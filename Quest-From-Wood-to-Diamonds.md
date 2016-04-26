@@ -1,0 +1,1 @@
+This quest line informs you in how to go from your starting wood tools, and obtain diamond tools. 
