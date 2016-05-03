@@ -1,21 +1,42 @@
 As your harvest level goes up so too does what kind of food you can cook.
 
+Hunger replenishment is tiered:
+ * Morsels - 1
+ * Snacks - 3
+ * Light meals - 4
+ * Meal - 7
+ * Large meal - 10 
+ * Feast - 14
+
+The more ingredients used to make an item the more Hunger is replenished.
+
+See (Hunger Overhaul)[http://minecraft.curseforge.com/projects/hunger-overhaul]
+
 ## Copper Grater
 
 Let's you make minced Ingredients. Often used directly in the Clay Pot or combined to make a meal.
 
 ## Clay Pot
 
-Triples what you put in. Makes Light meals. 
-JP, foods that you can eat even when full, will not give much saturation.
+Triples what you put in. 
+JP, foods that you can eat even when full, will not give much saturation. Most are Light meals.
 
 Soups stack to 32
+
+## Milk
+
+Requires Iron Bucket. Foods using this give more Saturation, or replenish more Hunger. 
+
+## Rice
+
+
 
 ## Iron Plate
 
 ### Meal Portions
 
-The Iron Plate primarily creates portions of full Meals. These are JP Food Plates. Need to rename them?
+The Iron Plate primarily creates portions of full Meals. These are JP Food Plates. Should I to rename them from plates to Portions? 
+
 4 portions will fill up both hunger and saturation. ( Need to play test. )
 
 The for the same amount of raw ingredients put into the Clay Pot this will make a 4 portion meal.
@@ -32,19 +53,19 @@ Baked items give good saturation.
 
 ## SandWiches
 
-Uses sliced bread. SandWiches are the top tier portable food. They give a high hunger refill, but
-
+SandWiches are light to Large Meals, they give a lot of Saturation. 75% of full Saturation.
 SandWiches stack to 16.
 
-Require Meat, prepared with Grater / Food Processor.Several vegetables, or food items prepared with Jaw Crusher.
+
+An example SandWich:
 
 The BLT SandWich, is made from: Processed meat, sliced bacon, sliced Cheese, sliced Tomato, a piece of lettuce and 2 slices of bread. 
 
-Processed meat is made in Food Processor with with any raw meat, garlic, and salt. It then needs to be cooked on the Iron Plate. Output from Food Processor is x2?
+Raw Processed meat is made in Food Processor with with any raw meat, garlic, and salt. It then needs to be cooked on the Iron Plate. Output from Food Processor is x3
 
 Raw Sliced bacon is made in the Food Processor, three across outputs x6. Then needs to be grilled on the Iron Plate. 
 
-Sliced Food items are made in the Food Processor, Three across, outputs 9? or More? sliced items. so x3?
+Sliced Food items are made in the Food Processor, Three across, outputs 12 sliced items. x4
 
 
 ## Tea Maker
