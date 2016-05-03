@@ -88,12 +88,35 @@ Can create Mithril.
 Triples what you put in. Makes Light meals. 
 JP, foods that you can eat even when full, will not give much saturation.
 
+Soups stack to 32
 
 ## Iron Plate
 
-Creates portions of full Meals. 
+### Meal Portions
+
+The Iron Plate primarily creates portions of full Meals. These are JP Food Plates. Need to rename them?
 4 portions will fill up both hunger and saturation.
 The for the same raw ingredients put into the Clay Pot this will make a 4 portion meal.
+
+Meal portions stack to 4
+
+### Baked Goods
+
+All baked items are made on the Iron Plate in oven mode. Like: bread, pie, cake, cookies.
+
+Baked items stack to 16.
+
+Baked items give good saturation.
+
+## SandWiches
+
+Uses sliced bread. SandWiches are the top tier portable food.
+
+SandWiches stack to 16.
+
+Require Meat, prepared with Grater / Food Processor. Several vegetables, or food items prepared with Jaw Crusher.
+
+Examples sliced Cheese, sliced Tomato. 
 
 ## Tea Maker
 
@@ -101,6 +124,11 @@ The for the same raw ingredients put into the Clay Pot this will make a 4 portio
 ## Food Processor 
 
 The Food Processor is an RF powered Copper Grater.
+
+## Jaw Crusher
+
+For Food items the Jaw Crusher is often used to make sliced versions. Or should I just use a Knife?
+
 
 # Machines Progression
 
