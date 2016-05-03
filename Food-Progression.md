@@ -10,7 +10,7 @@ Hunger replenishment is tiered:
 
 The more ingredients used to make an item the more Hunger is replenished.
 
-See (Hunger Overhaul)[http://minecraft.curseforge.com/projects/hunger-overhaul]
+See [Hunger Overhaul](http://minecraft.curseforge.com/projects/hunger-overhaul)
 
 ## Copper Grater
 
