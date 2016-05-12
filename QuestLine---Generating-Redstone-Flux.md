@@ -53,11 +53,11 @@ These are your beginning means of connecting RF machines. You must use an extrac
 
 Once you have a rolling machine, you can produce Wire Coils.
 
-Low Voltage Copper Wires suffer from large losses of power over a distance. It's best to use LV Wires to power machines from a transformer, from some higher Voltage. 
+**Low Voltage Copper Wires** suffer from large losses of power over a distance. It's best to use LV Wires to power machines from a transformer of some higher Voltage. 
 
-Medium Voltage Electrum Wires, 
+**Medium Voltage Electrum Wires** great choice for transferring the output of all but the largest engine. Too bad the use so much Electrum per Wire Coil.
 
-High Voltage wires,
+**High Voltage wires** are used to transferring the output of large engines over long distances. 
 
 ### Electrocraft RF cable
 
