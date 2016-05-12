@@ -5,26 +5,29 @@ It will also cover the wires you could use, and the possible dangers.
 
 ## Steam Power!
 
+###### Requirements:
+- Gold
+
 Hobbyist's Steam Engine
 
 ### Steam Boiler
 
 For those who really love steam.
 
-Requirements:
-- Gold
+
+
 
 
 ## Wind Power!
 
-Requirements:
+###### Requirements:
 - Steel?
 
 Windmill and the kinetic generator
 
 ## Rotational Dynamo
 
-Requirements:
+###### Requirements:
 - HSLA Steel
 
 This is an item from Rotarycraft, you will need an engine from Rotarycraft to power it. Due to the limitations imposed by the internal magnetic fields, it can take a maximum of 1024 Nm of torque at a maximum of 8192 rad/s. Any excess, while not dangerous, will be wasted.
@@ -44,7 +47,7 @@ These are your beginning means of connecting RF machines. You must use an extrac
 
 ### Immersive Engineering Wires
 
-Requirements:
+###### Requirements:
 - Existing RF Generator
 - Rolling Machine
 
@@ -61,10 +64,8 @@ High Voltage wires,
 
 ## Immersive Engineering Capacitors
 
-Requirements:
-- LV Capacitor
-- MV Capacitor
-- HV Capacitor
 
 ## Electrocraft RF Battery
 
+###### Requirements:
+- Kill a Wither
