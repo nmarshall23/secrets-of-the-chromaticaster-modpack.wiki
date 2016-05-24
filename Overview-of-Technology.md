@@ -75,26 +75,78 @@ Can create Mithril.
 
 ## Visited the Spirit World
 
+## Collected Pearls
 
 
 
-# Machines Progression
+# RF Production Progression
 
-## Vat
+1. Hobbyist's steam engine
+1. Boiler with Steam Engines.
+1. Windmill
+1. Diesel Generator
 
-## Coke Oven
+# Machine Parts Progression
 
-## Blast Furnace
+## Flint Harvest level
 
-## Rolling Machine
+1. Copper Gear
+2. Copper Plate
+3. Tin Plate
+4. Aluminum Rod
+
+## Iron Harvest level
+
+1. Iron Gear
+1. Iron Plate
+1. Iron Rod
+1. Brick Construction Block
+2. Iron Mechanical Part 
+
+## Steel Harvest level
+
+1. Steel Gear
+2. Steel Plate
+3. Steel Rod
+2. Steel Mechanical Part 
+
+## Visited Neither
+
+## Thermionic Fabricator
+Requires: RF Production, Iron Harvest level, Visited Neither
+
+1. Copper Electron Tube
+2. Certus Quartz Electron Tube
+
+## Laser
+Requires: Thermionic Fabricator, and Diamond Harvest level
+
+1. Red Chip
+
+## Has Endstone
+ 
+1. Silicon
+2. Transistor
+
+## Inscriber
+Requires: Laser
+
+Should Raw Circuit Board be made in a Inscriber?
+
+1. Calculation Processor
+
+## Microchip
+Requires: Inscriber
+
+Tier 1 Microchip is only slightly changed to use Red Chips, and Aluminum nuggets
+Tier 2 Microchip is made with a Calculation Processor, silver something, a Transistor, Gold nuggets
+Tier 3 Microchip is... Electrum nuggets, Engineering Processor. 
+
 
 
 # Witchery Progression
 
-## Craft a Witches' Oven
-
-## Craft a Witches' Cauldron
-
-## Build an Altar 
-
-## Craft a Distillery
+1. Craft a Witch's Oven
+1. Craft a Witch's Cauldron
+1. Build an Altar 
+1. Craft a Distillery
