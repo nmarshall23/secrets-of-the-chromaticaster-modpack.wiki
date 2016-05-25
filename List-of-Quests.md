@@ -2,20 +2,25 @@ What machines you can craft depends on what both what you can harvest and what o
 
 # Things Harvest Levels Enable
 
-
 ## Wood
 
-The basic level. 
+The basic level, you start at this.
 
 ## Flint
 
-You can collect Water but not place it.
+You can collect Water but not place it.?? How again?
+You can craft a Flint Axe, your first LumberAxe.
+
 
 ## Tin
 
-You can craft a Watering Can
+You can craft:
+* a Watering Can
+* the Engineer's Hammer
 
 ## Bronze
+
+You can craft a Bronze Pickaxe and harvest Iron.
 
 ### Iron
 
@@ -33,13 +38,14 @@ You can build a Kinetic Dynamo, and a Windmill.
 Can craft:
 * BuildCraft Lasers
 
+Can start building Immersive Engineering machines.
 
 ## Diamond
 
 Limited RF storage is available.
 
 Can craft:
-* Buildcraft automation machines.
+* Buildcraft building machines.
 
 
 ## Mithril 
