@@ -21,6 +21,7 @@ You can craft:
 ## Bronze
 
 You can craft a Bronze Pickaxe and harvest Iron.
+A basic option for producing RF is available. 
 
 ### Iron
 
@@ -28,12 +29,11 @@ You can collect Water and place it in the world.
 You start producing RF.
 
 Can craft:
-* Rolling Machine
+* Rolling Machine, Buildcraft Filling Machine, Thermionic Fabricator
 
+Limited RF storage is available. 
 
 ## Steel
-
-You can build a Kinetic Dynamo, and a Windmill.
 
 Can craft:
 * BuildCraft Lasers
@@ -42,11 +42,11 @@ Can start building Immersive Engineering machines.
 
 ## Diamond
 
-Limited RF storage is available.
-
 Can craft:
-* Buildcraft building machines.
+* Buildcraft builder machine.
+* Kinetic Dynamo, and a Windmill.
 
+Upgraded RF storage is available. 
 
 ## Mithril 
 
