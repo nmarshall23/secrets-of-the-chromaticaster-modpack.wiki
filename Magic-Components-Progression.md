@@ -12,7 +12,14 @@ ChromatiCraft plants:
 | Flow Ivy     | Hills Biome  | living Essence| nature incarnate  |
 
 
-Common Plants Drops
+Common Plants Drops:
+
+Wichery Plants:
+
+| Plant Name |
+|------------|
+| Belladonna |
+| 
 
 Items used by Tiers:
 1. Common Plants Drops
