@@ -3,8 +3,35 @@ Magic Components Progression, follows what you have collected, and what items in
 
 ChromatiCraft plants:
 
-1. Ender Flower, Ender forest, teleDust,     jumping from location to location
-2. Reso Clover,  Ender forest, energyPowder, energetic
-3. Luma Lily,    Snow Biome,   icyDust       bind things together
-4. Void Reed,    Swamp Biome,  voidDust,     vertigo and space
-5. Flow Ivy,     Hills Biome,  livingEssence,nature incarnate
+| Plant Name | Found in | Drops  | Notes |
+|------------|----------|--------|-------|
+| Ender Flower | Ender Forest | tele Dust     | jumping from location to location  |
+| Reso Clover  | Ender Forest | energy Powder | energetic  |
+| Luma Lily    | Snow Biome   | icy Dust      | bind things together  |
+| Void Reed    | Swamp Biome  | void Dust     | vertigo and space  |
+| Flow Ivy     | Hills Biome  | living Essence| nature incarnate  |
+
+
+Common Plants Drops
+
+Items used by Tiers:
+1. Common Plants Drops
+a. Chromatic Craft
+b. Witchery
+2. Uncommon Drops
+a. Chromatic Craft Jungle Plant
+b. Dog's Tongue
+c. Spider's Eye
+3. Witches Oven Fumes
+4. Mutandis
+5. Distillery, mostly Oil of Vitriol. 
+6. Charged attuned stone
+7. Has Mithril
+
+In practicality the Tiers are Craftable:
+1. After finding an Ender Forest, with uncommon Drop.
+2. After Iron, and found all Witchery Plants.
+3. Found all Chromatic Craft plants, and has Mutandis
+4. After has a Diamond, for the Distillery.
+5. After has a Diamond, and has charged an attuned stone.
+6. Has Mithril
