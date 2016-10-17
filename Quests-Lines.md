@@ -29,6 +29,9 @@ Make wires and plates cheaper.
 
 ## The Abyssal Plane
 Covers quests in the Nether. Is opened by harvesting Obsidian, then entering the Nether.
+* Collect Netherrack, Glowstone, and Nether Quartz
+* Kill Wither skeletons
+* Kill a Wither boss.
 
 ## Odyssey of Steel
 Steel Harvest level. Is Opened by crafting a basic blast furnace and having a Steel Ingot.
@@ -38,3 +41,4 @@ Triple Ores.
 
 ## The Deep Dark
 Covers quests in the deep dark. Is Opened by ???
+Best place to find rare ores, like AE Quartz, and Platinum. 
