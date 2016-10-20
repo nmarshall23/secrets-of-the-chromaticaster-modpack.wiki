@@ -14,31 +14,43 @@ Introduces the magic mods:
  * Wichery
 
 ## Odyssey of Bronze
-Bronze Harvest level. Is opened by crafting Bronze dust. Beginning Automation, and Redstone Flux production.
-Intro to Forestry Bees.
-LV wires.
-Jaw Crusher, let's you double your ores.
+Bronze Harvest level. Is opened by crafting Bronze dust. 
+Covers: 
+ * Beginning Automation
+ * Redstone Flux production.
+ * Intro to Forestry Bees.
+ * LV wires.
+ * Double ores via Jaw Crusher
 
 ## The Neglected Land
 Covers quests in the Twilight Forest. Is Opened by paying the toll, and making an Offering, then entering the Forest.
 
 ## Odyssey of Iron
-Iron Harvest level. Is Opened by harvesting Iron Ore. Better Redstone Flux production via Steam Boiler.
-MV wires and LV Capacitor.
-Make wires and plates cheaper.
+Iron Harvest level. Is Opened by harvesting Iron Ore. 
+Covers:
+ * Better Redstone Flux production via Steam Boiler.
+ * MV wires and LV Capacitor.
+ * Make wires and plates cheaper, via Rolling Machine.
+ * Railcraft: Tracks, Trains, Minecart detectors, routing
+ * Large scale farming, via AgriCraft sprinkler
+ * Water pump
 
-## The Abyssal Plane
+## The Lower Planes
+
+# The Abyssal Plane
 Covers quests in the Nether. Is opened by harvesting Obsidian, then entering the Nether.
-* Collect Netherrack, Glowstone, and Nether Quartz
-* Kill Wither skeletons
-* Kill a Wither boss.
+
+# The Deep Dark
+Covers quests in the deep dark. Is Opened after ???.
+Best place to find rare ores, like AE Quartz, and Platinum. 
+
 
 ## Odyssey of Steel
 Steel Harvest level. Is Opened by crafting a basic blast furnace and having a Steel Ingot.
-HV wires and MV Capacitor.
-Make gears, and rods much cheaper.
-Triple Ores.
-
-## The Deep Dark
-Covers quests in the deep dark. Is Opened by ???
-Best place to find rare ores, like AE Quartz, and Platinum. 
+Covers:
+ * HV wires and MV Capacitor.
+ * Make gears, and rods much cheaper.
+ * Triple Ores via IE..
+ * Buildcraft Lasers and Assembly Table.
+ * Buildcraft Architect and Builder
+ * RotaryCraft? 
