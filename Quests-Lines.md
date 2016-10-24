@@ -1,9 +1,12 @@
 List of Quest Lines and brief definition
 
 ## Prelude
-Covers basic changes from vanilla minecraft. Flint Harvest level. 
-How to make a farm.
-How to cook using to use Apple Milk Tea clay pot.
+Basic Survival. Flint Harvest level.
+
+Covers: 
+ * Basic changes from vanilla minecraft
+ * Farming with Garden soil
+ * Cooking using to use Apple Milk Tea clay pot.
 
 ## Forgotten Magics
 Covers magics you will discover by exploring.
@@ -14,7 +17,8 @@ Introduces the magic mods:
  * Wichery
 
 ## Odyssey of Bronze
-Bronze Harvest level. Is opened by crafting Bronze dust. 
+Bronze Harvest level. Is opened by crafting Bronze dust.
+
 Covers: 
  * Beginning Automation
  * Redstone Flux production.
@@ -27,6 +31,7 @@ Covers quests in the Twilight Forest. Is Opened by paying the toll, and making a
 
 ## Odyssey of Iron
 Iron Harvest level. Is Opened by harvesting Iron Ore. 
+
 Covers:
  * Better Redstone Flux production via Steam Boiler.
  * MV wires and LV Capacitor.
