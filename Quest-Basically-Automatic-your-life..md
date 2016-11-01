@@ -1,1 +1,0 @@
-This questline teaches you how to use BuildCraft pipes. 
